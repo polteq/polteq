@@ -1,3 +1,3 @@
 # Hi, 👋
 
-Welcome to our Github!
+Welcome to our GitHub!
