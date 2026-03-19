@@ -1,1 +1,3 @@
-# polteq
+# Hi, 👋
+
+Welcome to our Github!
